@@ -1,0 +1,116 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="72%">
+      <stop offset="0%" stop-color="#091738" />
+      <stop offset="55%" stop-color="#040D24" />
+      <stop offset="100%" stop-color="#020817" />
+    </radialGradient>
+    <linearGradient id="border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF" />
+      <stop offset="50%" stop-color="#0066FF" />
+      <stop offset="100%" stop-color="#8B35FF" />
+    </linearGradient>
+    <linearGradient id="leftBrain" x1="20%" y1="10%" x2="90%" y2="95%">
+      <stop offset="0%" stop-color="#00E5FF" />
+      <stop offset="65%" stop-color="#00A3FF" />
+      <stop offset="100%" stop-color="#0066FF" />
+    </linearGradient>
+    <linearGradient id="rightBrain" x1="10%" y1="10%" x2="90%" y2="95%">
+      <stop offset="0%" stop-color="#0066FF" />
+      <stop offset="50%" stop-color="#5B4BFF" />
+      <stop offset="100%" stop-color="#8B35FF" />
+    </linearGradient>
+    <linearGradient id="fillLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#0066FF" stop-opacity="0.08" />
+    </linearGradient>
+    <linearGradient id="fillRight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0066FF" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#8B35FF" stop-opacity="0.22" />
+    </linearGradient>
+    <linearGradient id="capTop" x1="18%" y1="12%" x2="88%" y2="88%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="42%" stop-color="#E2EEFF" />
+      <stop offset="76%" stop-color="#7AD7FF" />
+      <stop offset="100%" stop-color="#0066FF" />
+    </linearGradient>
+    <linearGradient id="capBase" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="45%" stop-color="#93C5FD" />
+      <stop offset="100%" stop-color="#0066FF" />
+    </linearGradient>
+    <linearGradient id="tassel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="45%" stop-color="#00E5FF" />
+      <stop offset="100%" stop-color="#0066FF" />
+    </linearGradient>
+    <linearGradient id="glass" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="ambCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="ambViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8B35FF" stop-opacity="0.36" />
+      <stop offset="100%" stop-color="#8B35FF" stop-opacity="0" />
+    </radialGradient>
+    <filter id="glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect x="4" y="4" width="120" height="120" rx="27" fill="url(#bg)" />
+  <circle cx="44" cy="80" r="32" fill="url(#ambCyan)" />
+  <circle cx="84" cy="80" r="32" fill="url(#ambViolet)" />
+  <path d="M 18 28 C 18 15, 28 8, 42 8 L 86 8 C 100 8, 110 15, 110 28 C 90 19, 38 19, 18 28 Z" fill="url(#glass)" />
+  <rect x="4" y="4" width="120" height="120" rx="27" stroke="url(#border)" stroke-width="2.5" stroke-opacity="0.9" />
+
+  <g filter="url(#glow)">
+    <path d="M 61.5 57.5 C 58 53, 50 52, 43.5 54.5 C 36 53, 29.5 58.5, 29 65.5 C 23.5 68.5, 22 76.5, 25.5 82.5 C 24 89.5, 29 96.5, 36.5 98 C 40 104, 48.5 106, 55.5 103 C 59 104, 61.5 101.5, 61.5 97.5 Z" fill="url(#fillLeft)" stroke="url(#leftBrain)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 66.5 57.5 C 70 53, 78 52, 84.5 54.5 C 92 53, 98.5 58.5, 99 65.5 C 104.5 68.5, 106 76.5, 102.5 82.5 C 104 89.5, 99 96.5, 91.5 98 C 88 104, 79.5 106, 72.5 103 C 69 104, 66.5 101.5, 66.5 97.5 Z" fill="url(#fillRight)" stroke="url(#rightBrain)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+
+    <path d="M 56.5 62.5 L 47 62.5 L 41 68.5" stroke="#00E5FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 56.5 76.5 L 41 76.5 L 33.5 83" stroke="#00C2FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 56.5 89.5 L 47 89.5 L 42.5 94.5" stroke="#0066FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 56.5 65 L 56.5 93" stroke="url(#leftBrain)" stroke-width="2.8" stroke-linecap="round" />
+
+    <path d="M 71.5 62.5 L 81 62.5 L 87 68.5" stroke="#3B82F6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 71.5 76.5 L 87 76.5 L 94.5 83" stroke="#6D5BFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 71.5 89.5 L 81 89.5 L 85.5 94.5" stroke="#8B35FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 71.5 65 L 71.5 93" stroke="url(#rightBrain)" stroke-width="2.8" stroke-linecap="round" />
+
+    <circle cx="41" cy="68.5" r="3" fill="#00E5FF" />
+    <circle cx="41" cy="68.5" r="1.2" fill="#FFFFFF" />
+    <circle cx="33.5" cy="83" r="3" fill="#00E5FF" />
+    <circle cx="33.5" cy="83" r="1.2" fill="#FFFFFF" />
+    <circle cx="42.5" cy="94.5" r="3" fill="#0088FF" />
+    <circle cx="42.5" cy="94.5" r="1.2" fill="#FFFFFF" />
+    <circle cx="56.5" cy="76.5" r="2.6" fill="#00E5FF" />
+
+    <circle cx="87" cy="68.5" r="3" fill="#3B82F6" />
+    <circle cx="87" cy="68.5" r="1.2" fill="#FFFFFF" />
+    <circle cx="94.5" cy="83" r="3" fill="#8B35FF" />
+    <circle cx="94.5" cy="83" r="1.2" fill="#FFFFFF" />
+    <circle cx="85.5" cy="94.5" r="3" fill="#8B35FF" />
+    <circle cx="85.5" cy="94.5" r="1.2" fill="#FFFFFF" />
+    <circle cx="71.5" cy="76.5" r="2.6" fill="#6D5BFF" />
+  </g>
+
+  <g>
+    <path d="M 45 36.5 L 45 45 C 52 50, 76 50, 83 45 L 83 36.5 Z" fill="url(#capBase)" stroke="#00E5FF" stroke-width="1.2" stroke-opacity="0.85" />
+    <path d="M 45 42.5 C 52 47.5, 76 47.5, 83 42.5 L 83 45 C 76 50, 52 50, 45 45 Z" fill="#020817" fill-opacity="0.38" />
+    <path d="M 27 29.5 L 64 43.2 L 101 29.5 L 101 31.8 L 64 45.5 L 27 31.8 Z" fill="#0066FF" />
+    <polygon points="64,16 101,29.5 64,43 27,29.5" fill="url(#capTop)" stroke="#FFFFFF" stroke-width="1.2" stroke-linejoin="round" />
+    <polygon points="64,17.2 84,24.5 64,31.5 31,29.5" fill="#FFFFFF" fill-opacity="0.45" />
+    <path d="M 64 29.2 Q 80 29.8 92.5 33.2 L 92.5 47" stroke="url(#tassel)" stroke-width="2.3" stroke-linecap="round" fill="none" />
+    <circle cx="92.5" cy="47.5" r="2.3" fill="#FFFFFF" />
+    <path d="M 92.5 48.5 L 89.2 57.5 Q 92.5 59, 95.8 57.5 Z" fill="url(#tassel)" />
+    <circle cx="64" cy="29.2" r="2.7" fill="#FFFFFF" stroke="#0066FF" stroke-width="1" />
+  </g>
+</svg>

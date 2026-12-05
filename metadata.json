@@ -1,0 +1,6 @@
+{
+  "name": "EDUPATH AI",
+  "description": "Learn Anything. Build Every Skill. Become Career Ready. Personalized AI-powered education and skill roadmaps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
